@@ -9,7 +9,7 @@ Udover en mulig foreskel i underviserbaggrund er teknikfaget også opdelt i emne
 Der er ikke en eksakt skabelon til noget teknikfagsprojekt da hver retning DDU, UP, Proces og byg har hver deres måde at tilgå tingene og hvad de anser som vigtige. 
 
 1. Indledning
-    1a. Initierende problem
+   1. Initierende problem
 
 
 
