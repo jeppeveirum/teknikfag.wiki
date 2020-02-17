@@ -10,6 +10,11 @@ Der er ikke en eksakt skabelon til noget teknikfagsprojekt da hver retning DDU, 
 
 1. Indledning
    1. Initierende problem
+2. Analyse
+3. Problemformulering
+4. Design
+5. Implementering
+6. Evaluering
 
 
 
